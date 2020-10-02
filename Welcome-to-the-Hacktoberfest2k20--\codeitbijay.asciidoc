@@ -7,9 +7,9 @@
 Anyone can send any type of code.
 
 
-### Steps to contribute:)
+**Steps to contribute:)**
 
-1. step 1) Register for Hacktoberfest https://hacktoberfest.digitalocean.com/
+1. step 1) Register for Hacktoberfest • [Home](https://hacktoberfest.digitalocean.com/)
 2. step 2) Fork this repository
 3. step 3) Add a Program in the specified folder of the language you like (if your language is not specified you can make that folder and then add your code in that folder
 4. step 4) Send a pull request and you are done with your first contribution!
