@@ -15,4 +15,4 @@ Anyone can send any type of code.
 4. step 4) Send a pull request and you are done with your first contribution!
 5. step 5) Give this project a star if you liked working on it and share it as much as you can with people new to Open Source
 
-### HAPPY CODING , HAPPY HACKTOBERFEST2K20
+HAPPY CODING , HAPPY HACKTOBERFEST2K20
